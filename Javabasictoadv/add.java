@@ -1,4 +1,6 @@
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 public class add {
     static int f = 10;
 
@@ -16,6 +18,7 @@ public class add {
 
 }
 =======
+>>>>>>> main
 public class add {
     static int f = 10;
 
@@ -32,4 +35,7 @@ public class add {
     }
 
 }
+<<<<<<< HEAD
+=======
 >>>>>>> 5b345f5adc84ab4e293727bea660d3581fcf5742
+>>>>>>> main

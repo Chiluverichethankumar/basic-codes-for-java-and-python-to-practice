@@ -1,4 +1,6 @@
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 // // with out using this key word
 
 // public class This {
@@ -69,6 +71,7 @@ class This {
     }
 
 =======
+>>>>>>> main
 // // with out using this key word
 
 // public class This {
@@ -138,5 +141,8 @@ class This {
         System.out.println(myobj3.age);
     }
 
+<<<<<<< HEAD
+=======
 >>>>>>> 5b345f5adc84ab4e293727bea660d3581fcf5742
+>>>>>>> main
 }

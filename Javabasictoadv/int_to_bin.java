@@ -1,4 +1,6 @@
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 // class int_to_bin {
 //     public static void main(String args[]) {
 //         int n = 10;
@@ -114,6 +116,7 @@ class Car {
     }
 }
 =======
+>>>>>>> main
 // class int_to_bin {
 //     public static void main(String args[]) {
 //         int n = 10;
@@ -228,4 +231,7 @@ class Car {
         return this.speed;
     }
 }
+<<<<<<< HEAD
+=======
 >>>>>>> 5b345f5adc84ab4e293727bea660d3581fcf5742
+>>>>>>> main

@@ -1,4 +1,6 @@
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 import java.util.*;
 
 public class Programs {
@@ -172,6 +174,7 @@ public class Programs {
 
 }
 =======
+>>>>>>> main
 import java.util.*;
 
 public class Programs {
@@ -230,6 +233,8 @@ public class Programs {
 
     }
 
+<<<<<<< HEAD
+=======
     // Armstrong Number
 
     // 1: 11 = 1
@@ -293,14 +298,18 @@ public class Programs {
 
     }
 
+>>>>>>> main
     public static void main(String args[]) {
         Scanner Myscn = new Scanner(System.in);
         Programs Myobj = new Programs();
 
+<<<<<<< HEAD
+=======
         // classnmae obj=new calssnmae();
         // obj.classnmae.methodnmae("value");
         // obj.methodnmae("value");
 
+>>>>>>> main
         // Fibonacci series
 
         // System.out.println("Fibonacci_Series" + "\n" + "Enter number:");
@@ -315,6 +324,11 @@ public class Programs {
 
         // Palindrome
 
+<<<<<<< HEAD
+        System.out.println("Palindrome" + "\n" + "Enter number:");
+        int Palindrome = Myscn.nextInt();
+        Myobj.Palindrome(Palindrome);
+=======
         // System.out.println("Palindrome" + "\n" + "Enter number:");
         // int Palindrome = Myscn.nextInt();
         // Myobj.Palindrome(Palindrome);
@@ -340,8 +354,12 @@ public class Programs {
         System.out.println("ASCII Value" + "\n" + "Enter Char:");
         char ASCII = Myscn.next().charAt(0);
         ASCII(ASCII);
+>>>>>>> main
 
     }
 
 }
+<<<<<<< HEAD
+=======
 >>>>>>> 5b345f5adc84ab4e293727bea660d3581fcf5742
+>>>>>>> main
